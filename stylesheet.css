@@ -200,7 +200,7 @@ div div p {
         margin-bottom: 3em;
     }
 
-    #gameGallery img {
+    #gameGallery img, video {
         width: 100%;
     }
 
@@ -339,7 +339,7 @@ ul {
     text-align: left;
 }
 
-div img {
+div img, video {
     width: 100%;
     border: 3px solid white;
 }
