@@ -23,6 +23,11 @@ footer {
 #about {
     margin-top: 10vh;
     margin-bottom: 2rem;
+
+    img {
+        width: 60% !important;
+        max-height: 100%;
+    }
 }
 
 h2,
@@ -200,7 +205,8 @@ div div p {
         margin-bottom: 3em;
     }
 
-    #gameGallery img, video {
+    #gameGallery img,
+    video {
         width: 100%;
     }
 
@@ -292,6 +298,16 @@ div div p {
 
     #about {
         margin-top: 10vh;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 1fr;
+        img {
+            grid-column: 2/3;
+            grid-row: 1/3;
+            align-self: center;
+            justify-self: center;
+            width: 75% !important;
+        }
     }
 
 }
@@ -312,6 +328,7 @@ div div p {
             flex-wrap: wrap;
         }
     }
+
     #contact ul li:first-child {
         display: list-item;
     }
@@ -339,7 +356,8 @@ ul {
     text-align: left;
 }
 
-div img, video {
+div img,
+video {
     width: 100%;
     border: 3px solid white;
 }
